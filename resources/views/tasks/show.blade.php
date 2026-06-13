@@ -148,7 +148,9 @@
 @section('content')
 <div class="page-header">
     <h1 class="page-title">Task Detail + AI Summary</h1>
-    <a href="{{ route('tasks.create') }}" class="btn-primary">+ New Task</a>
+    @if(auth()->user()->isAdmin())
+        <a href="{{ route('tasks.create') }}" class="btn-primary">+ New Task</a>
+    @endif
 </div>
 
 <!-- Filter Bar (matching mockup) -->
@@ -200,8 +202,6 @@
             </div>
             <div class="ai-summary-text">{{ $task->ai_summary }}</div>
             <div class="ai-priority-line">
-                <strong>AI Summary:</strong> {{ $task->ai_summary }}
-                <br>
                 <strong>AI Priority:</strong>
                 <span class="badge badge-{{ $task->ai_priority?->value ?? 'low' }}" style="margin-left:4px;">
                     {{ ucfirst($task->ai_priority?->value ?? 'N/A') }}

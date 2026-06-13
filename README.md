@@ -1,6 +1,6 @@
 # 🤖 Laravel Senior Machine Test — AI-Assisted Task Management System
 
-> Built by: [Your Name]
+> Built by: Shahin Ismail
 > Stack: Laravel 12, MySQL, Blade, Tailwind CSS, Repository Pattern, AI Integration (Mock + Real)
 > Submission for: Adivinar Catalyst IT Solutions — Laravel Developer Position
 
